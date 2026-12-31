@@ -508,7 +508,7 @@ export default function App() {
                           {p.brand} · {p.category}
                         </p>
                       </div>
-                      <span className="font-mono-num text-sm font-bold text-white">${p.price}</span>
+                      <span className="font-mono-num text-sm font-bold text-white whitespace-nowrap shrink-0">PKR {p.price}</span>
                     </button>
                   ))
                 )}
@@ -576,7 +576,7 @@ export default function App() {
                         >
                           {p.name}
                         </button>
-                        <p className="font-mono-num text-xs text-zinc-300 mt-0.5">${p.price}</p>
+                        <p className="font-mono-num text-xs text-zinc-300 mt-0.5">PKR {p.price}</p>
                         <div className="mt-2 flex items-center gap-2">
                           <button
                             type="button"

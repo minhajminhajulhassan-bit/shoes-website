@@ -107,11 +107,11 @@ export function ProductCard({
 
         {/* Price + Add to Cart */}
         <div className="mt-auto pt-4 flex items-center justify-between gap-3 border-t border-white/[0.06]">
-          <div className="flex items-baseline gap-2">
-            <span className="font-mono-num text-lg font-bold text-white">${product.price}</span>
+          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 min-w-0">
+            <span className="font-mono-num text-base sm:text-lg font-bold text-white whitespace-nowrap">PKR {product.price}</span>
             {product.originalPrice > product.price && (
-              <span className="font-mono-num text-xs text-zinc-500 line-through">
-                ${product.originalPrice}
+              <span className="font-mono-num text-xs text-zinc-500 line-through whitespace-nowrap">
+                PKR {product.originalPrice}
               </span>
             )}
           </div>

@@ -90,7 +90,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
   bannerEyebrow: 'Limited Season Offer',
   bannerTitle: 'Unlock 20% Off Neon Collection Drops',
   bannerDescription:
-    'Apply promo code NEON20 at checkout plus complimentary express delivery on orders over $150.',
+    'Apply promo code NEON20 at checkout plus complimentary express delivery on orders over PKR 150.',
   bannerCode: 'NEON20',
   aboutEyebrow: 'About STEPZONE',
   aboutTitle: 'Engineered for Motion. Built for Presence.',
@@ -104,7 +104,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
   ],
   instagramHandle: '@STEPZONE.OFFICIAL',
   contactEmail: 'care@stepzone.store',
-  contactPhone: '+92 300 8451200',
+  contactPhone: '03323470406',
   contactAddress: 'Gulberg Flagship, LHR',
   footerTagline:
     'Step Into Your Style. Premium performance footwear, sculptural sneakers, and tailored leather silhouettes.',
@@ -169,7 +169,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
     {
       id: 'faq-2',
       q: 'Which payment methods do you support?',
-      a: 'You can pay via Cash on Delivery (COD) nationwide, JazzCash mobile wallet, or Easypaisa mobile account. Express shipping is complimentary on all orders over $150.',
+      a: 'You can pay via Cash on Delivery (COD) nationwide, JazzCash mobile wallet, or Easypaisa mobile account. Express shipping is complimentary on all orders over PKR 150.',
     },
     {
       id: 'faq-3',

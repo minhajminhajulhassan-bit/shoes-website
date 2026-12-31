@@ -70,10 +70,10 @@ export function QuickViewModal({
               </p>
               <h2 className="mt-1.5 font-display text-2xl font-bold text-white">{product.name}</h2>
               <div className="mt-2 flex items-center gap-3">
-                <span className="font-mono-num text-2xl font-bold text-white">${product.price}</span>
+                <span className="font-mono-num text-2xl font-bold text-white whitespace-nowrap">PKR {product.price}</span>
                 {product.originalPrice > product.price && (
-                  <span className="font-mono-num text-sm text-zinc-500 line-through">
-                    ${product.originalPrice}
+                  <span className="font-mono-num text-sm text-zinc-500 line-through whitespace-nowrap">
+                    PKR {product.originalPrice}
                   </span>
                 )}
                 <span className="flex items-center gap-1 text-xs text-zinc-300 font-mono-num ml-auto">

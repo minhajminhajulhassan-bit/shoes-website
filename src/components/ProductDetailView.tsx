@@ -169,12 +169,12 @@ export function ProductDetailView({
 
               <div className="mt-3 flex items-center gap-4">
                 <div className="flex items-baseline gap-2.5">
-                  <span className="font-mono-num text-3xl font-bold text-white">
-                    ${product.price}
+                  <span className="font-mono-num text-3xl font-bold text-white whitespace-nowrap">
+                    PKR {product.price}
                   </span>
                   {product.originalPrice > product.price && (
-                    <span className="font-mono-num text-base text-zinc-500 line-through">
-                      ${product.originalPrice}
+                    <span className="font-mono-num text-base text-zinc-500 line-through whitespace-nowrap">
+                      PKR {product.originalPrice}
                     </span>
                   )}
                 </div>
@@ -315,7 +315,7 @@ export function ProductDetailView({
             <div className="grid grid-cols-2 gap-3 pt-3 border-t border-white/[0.06] text-xs text-zinc-400">
               <div className="flex items-center gap-2">
                 <Truck className="w-4 h-4 text-blue-400 shrink-0" />
-                <span>Free express shipping $150+</span>
+                <span>Free express shipping PKR 150+</span>
               </div>
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-violet-400 shrink-0" />

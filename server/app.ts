@@ -1069,7 +1069,7 @@ export function createApiApp() {
     const type = req.body?.type === 'flat' ? 'flat' : 'percent';
     const rawVal = Number(req.body?.value) || 0;
     const value = type === 'percent' ? Math.max(1, Math.min(95, rawVal)) : Math.max(1, Math.min(10000, rawVal));
-    const label = sanitizeStr(req.body?.label, 80) || (type === 'percent' ? `${value}% Off` : `$${value} Off`);
+    const label = sanitizeStr(req.body?.label, 80) || (type === 'percent' ? `${value}% Off` : `PKR ${value} Off`);
     const active = req.body?.active !== undefined ? Boolean(req.body.active) : true;
 
     if (!code || code.length < 3) {

@@ -75,7 +75,7 @@ const FAQS = [
   },
   {
     q: 'Which payment methods do you support?',
-    a: 'You can pay via Cash on Delivery (COD) nationwide, JazzCash mobile wallet, or Easypaisa mobile account. Express shipping is complimentary on all orders over $150.',
+    a: 'You can pay via Cash on Delivery (COD) nationwide, JazzCash mobile wallet, or Easypaisa mobile account. Express shipping is complimentary on all orders over PKR 150.',
   },
   {
     q: 'What is your return & size-exchange policy?',
@@ -418,10 +418,13 @@ export function EditorialSections({
                   <Mail className="w-3.5 h-3.5 text-violet-400" />
                   {siteContent?.contactEmail || 'care@stepzone.store'}
                 </span>
-                <span className="flex items-center gap-2">
-                  <Phone className="w-3.5 h-3.5 text-blue-400" />
-                  {siteContent?.contactPhone || '+92 300 8451200'}
-                </span>
+                <a
+                  href={`tel:${(siteContent?.contactPhone || '03323470406').replace(/[^\d+]/g, '')}`}
+                  className="flex items-center gap-2 hover:text-white transition-colors font-mono-num"
+                >
+                  <Phone className="w-3.5 h-3.5 text-blue-400 shrink-0" />
+                  {siteContent?.contactPhone || '03323470406'}
+                </a>
                 <span className="flex items-center gap-2">
                   <MapPin className="w-3.5 h-3.5 text-pink-400" />
                   {siteContent?.contactAddress || 'Gulberg Flagship, LHR'}
@@ -444,6 +447,13 @@ export function EditorialSections({
                 {siteContent?.footerTagline ||
                   'Step Into Your Style. Premium performance footwear, sculptural sneakers, and tailored leather silhouettes.'}
               </p>
+              <a
+                href={`tel:${(siteContent?.contactPhone || '03323470406').replace(/[^\d+]/g, '')}`}
+                className="inline-flex items-center gap-2 text-xs text-zinc-300 hover:text-white transition-colors font-mono-num"
+              >
+                <Phone className="w-3.5 h-3.5 text-blue-400 shrink-0" />
+                {siteContent?.contactPhone || '03323470406'}
+              </a>
             </div>
 
             <div>

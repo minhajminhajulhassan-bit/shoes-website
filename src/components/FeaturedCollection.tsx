@@ -113,7 +113,7 @@ export function FeaturedCollection({
               </h3>
               <p className="mt-2 text-sm text-zinc-300 leading-relaxed">
                 {siteContent?.bannerDescription ||
-                  'Apply promo code NEON20 at checkout plus complimentary express delivery on orders over $150.'}
+                  'Apply promo code NEON20 at checkout plus complimentary express delivery on orders over PKR 150.'}
               </p>
             </div>
 

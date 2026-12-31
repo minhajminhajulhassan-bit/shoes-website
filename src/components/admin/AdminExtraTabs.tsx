@@ -48,7 +48,7 @@ export function CouponsTab({ coupons, onRefresh, onFeedback }: CouponsTabProps) 
           code: code.trim().toUpperCase(),
           type,
           value: Number(value),
-          label: label.trim() || (type === 'percent' ? `${value}% Off` : `$${value} Off`),
+          label: label.trim() || (type === 'percent' ? `${value}% Off` : `PKR ${value} Off`),
           active,
         });
         onFeedback(`Coupon ${code.trim().toUpperCase()} created.`);
@@ -117,7 +117,7 @@ export function CouponsTab({ coupons, onRefresh, onFeedback }: CouponsTabProps) 
               className="w-full rounded-xl border border-white/10 bg-[#07070B] px-3.5 py-2.5 text-sm text-white"
             >
               <option value="percent">Percent (%)</option>
-              <option value="flat">Flat Amount ($)</option>
+              <option value="flat">Flat Amount (PKR)</option>
             </select>
           </div>
           <div>
@@ -171,7 +171,7 @@ export function CouponsTab({ coupons, onRefresh, onFeedback }: CouponsTabProps) 
               <div className="flex items-center gap-3">
                 <span className="font-mono-num text-base font-bold text-white">{c.code}</span>
                 <span className="font-mono-num text-xs font-semibold text-violet-300">
-                  {c.type === 'percent' ? `${c.value}% OFF` : `$${c.value} OFF`}
+                  {c.type === 'percent' ? `${c.value}% OFF` : `PKR ${c.value} OFF`}
                 </span>
                 <button
                   type="button"

@@ -157,8 +157,8 @@ export function CartDrawer({
                             <Plus className="w-3.5 h-3.5" />
                           </button>
                         </div>
-                        <span className="font-mono-num text-sm font-bold text-white">
-                          ${(item.price * item.quantity).toFixed(2)}
+                        <span className="font-mono-num text-sm font-bold text-white whitespace-nowrap">
+                          PKR {(item.price * item.quantity).toFixed(2)}
                         </span>
                       </div>
                     </div>
@@ -195,23 +195,23 @@ export function CartDrawer({
                 <div className="space-y-1.5 text-sm">
                   <div className="flex justify-between text-zinc-400">
                     <span>Subtotal</span>
-                    <span className="font-mono-num text-white">${subtotal.toFixed(2)}</span>
+                    <span className="font-mono-num text-white">PKR {subtotal.toFixed(2)}</span>
                   </div>
                   {discountAmount > 0 && (
                     <div className="flex justify-between text-emerald-400">
                       <span>Discount ({couponCode})</span>
-                      <span className="font-mono-num">-${discountAmount.toFixed(2)}</span>
+                      <span className="font-mono-num">-PKR {discountAmount.toFixed(2)}</span>
                     </div>
                   )}
                   <div className="flex justify-between text-zinc-400">
                     <span>Express Shipping</span>
                     <span className="font-mono-num text-white">
-                      {shipping === 0 ? 'Free' : `$${shipping.toFixed(2)}`}
+                      {shipping === 0 ? 'Free' : `PKR ${shipping.toFixed(2)}`}
                     </span>
                   </div>
                   <div className="flex justify-between pt-2 border-t border-white/[0.08] text-base font-bold text-white">
                     <span>Total</span>
-                    <span className="font-mono-num">${total.toFixed(2)}</span>
+                    <span className="font-mono-num">PKR {total.toFixed(2)}</span>
                   </div>
                 </div>
 

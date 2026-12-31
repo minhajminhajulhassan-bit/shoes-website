@@ -565,9 +565,9 @@ export function AdminDashboard({
               <>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                   {[
-                    { label: 'Total Revenue', val: `$${report.totalRevenue.toFixed(2)}` },
+                    { label: 'Total Revenue', val: `PKR ${report.totalRevenue.toFixed(2)}` },
                     { label: 'Total Orders', val: String(report.totalOrders) },
-                    { label: 'Avg. Order Value', val: `$${report.averageOrderValue.toFixed(2)}` },
+                    { label: 'Avg. Order Value', val: `PKR ${report.averageOrderValue.toFixed(2)}` },
                     { label: 'Active Customers', val: String(report.totalCustomers) },
                   ].map((kpi) => (
                     <div
@@ -598,7 +598,7 @@ export function AdminDashboard({
                                 {c.category} ({c.units} pairs)
                               </span>
                               <span className="font-mono-num text-white font-semibold">
-                                ${c.revenue.toFixed(2)}
+                                PKR {c.revenue.toFixed(2)}
                               </span>
                             </div>
                             <div className="h-2 rounded-full bg-white/[0.06] overflow-hidden">
@@ -630,7 +630,7 @@ export function AdminDashboard({
                             </p>
                           </div>
                           <span className="font-mono-num font-bold text-violet-300">
-                            ${p.revenue.toFixed(2)}
+                            PKR {p.revenue.toFixed(2)}
                           </span>
                         </div>
                       ))}
@@ -759,7 +759,7 @@ export function AdminDashboard({
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs text-zinc-400 mb-1">Original Price ($)</label>
+                  <label className="block text-xs text-zinc-400 mb-1">Original Price (PKR)</label>
                   <input
                     required
                     type="number"
@@ -770,7 +770,7 @@ export function AdminDashboard({
                   />
                 </div>
                 <div>
-                  <label className="block text-xs text-zinc-400 mb-1">Sale Price ($)</label>
+                  <label className="block text-xs text-zinc-400 mb-1">Sale Price (PKR)</label>
                   <input
                     required
                     type="number"
@@ -917,9 +917,9 @@ export function AdminDashboard({
                     </p>
                   </div>
                   <div className="text-right font-mono-num shrink-0">
-                    <p className="text-sm font-bold text-white">${p.price}</p>
+                    <p className="text-sm font-bold text-white whitespace-nowrap">PKR {p.price}</p>
                     {p.originalPrice > p.price && (
-                      <p className="text-xs text-zinc-500 line-through">${p.originalPrice}</p>
+                      <p className="text-xs text-zinc-500 line-through whitespace-nowrap">PKR {p.originalPrice}</p>
                     )}
                   </div>
                   <div className="flex items-center gap-1.5 shrink-0">
@@ -1303,8 +1303,8 @@ export function AdminDashboard({
                         {retryingOrderId === ord.id ? 'Sending...' : 'Retry WA'}
                       </button>
                     )}
-                    <span className="font-mono-num text-lg font-bold text-white">
-                      ${ord.total.toFixed(2)}
+                    <span className="font-mono-num text-lg font-bold text-white whitespace-nowrap">
+                      PKR {ord.total.toFixed(2)}
                     </span>
                     <select
                       value={ord.status}
@@ -1428,8 +1428,8 @@ export function AdminDashboard({
                         {cust.phone || '—'}
                       </td>
                       <td className="px-5 py-4 font-mono-num text-zinc-200">{cust.orderCount}</td>
-                      <td className="px-5 py-4 text-right font-mono-num font-semibold text-white">
-                        ${cust.totalSpent.toFixed(2)}
+                      <td className="px-5 py-4 text-right font-mono-num font-semibold text-white whitespace-nowrap">
+                        PKR {cust.totalSpent.toFixed(2)}
                       </td>
                       <td className="px-5 py-4 text-right">
                         {cust.isRegistered ? (

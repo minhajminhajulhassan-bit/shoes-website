@@ -126,7 +126,7 @@ export function CheckoutView({
               </div>
               <div className="flex justify-between pt-3 border-t border-white/[0.08] text-base font-bold">
                 <span className="text-white">Total Amount</span>
-                <span className="font-mono-num text-white">${confirmedOrder.total.toFixed(2)}</span>
+                <span className="font-mono-num text-white">PKR {confirmedOrder.total.toFixed(2)}</span>
               </div>
             </div>
 
@@ -335,8 +335,8 @@ export function CheckoutView({
                       UK {item.size} · {item.color} · Qty {item.quantity}
                     </p>
                   </div>
-                  <span className="font-mono-num font-semibold text-white">
-                    ${(item.price * item.quantity).toFixed(2)}
+                  <span className="font-mono-num font-semibold text-white whitespace-nowrap">
+                    PKR {(item.price * item.quantity).toFixed(2)}
                   </span>
                 </div>
               ))}
@@ -345,23 +345,23 @@ export function CheckoutView({
             <div className="space-y-2 pt-4 border-t border-white/[0.08] text-sm">
               <div className="flex justify-between text-zinc-400">
                 <span>Subtotal</span>
-                <span className="font-mono-num text-white">${subtotal.toFixed(2)}</span>
+                <span className="font-mono-num text-white">PKR {subtotal.toFixed(2)}</span>
               </div>
               {discountAmount > 0 && (
                 <div className="flex justify-between text-emerald-400">
                   <span>Promo ({couponCode})</span>
-                  <span className="font-mono-num">-${discountAmount.toFixed(2)}</span>
+                  <span className="font-mono-num">-PKR {discountAmount.toFixed(2)}</span>
                 </div>
               )}
               <div className="flex justify-between text-zinc-400">
                 <span>Delivery</span>
                 <span className="font-mono-num text-white">
-                  {shipping === 0 ? 'Free' : `$${shipping.toFixed(2)}`}
+                  {shipping === 0 ? 'Free' : `PKR ${shipping.toFixed(2)}`}
                 </span>
               </div>
               <div className="flex justify-between pt-3 border-t border-white/[0.08] text-lg font-bold text-white">
                 <span>Total</span>
-                <span className="font-mono-num">${total.toFixed(2)}</span>
+                <span className="font-mono-num">PKR {total.toFixed(2)}</span>
               </div>
             </div>
 
@@ -373,7 +373,7 @@ export function CheckoutView({
               className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 via-blue-600 to-pink-600 px-6 py-3.5 text-sm font-semibold text-white shadow-[0_0_24px_rgba(139,92,246,0.35)] hover:brightness-110 disabled:opacity-40 transition"
             >
               <Lock className="w-4 h-4" />
-              {submitting ? 'Processing Order...' : `Confirm Order · $${total.toFixed(2)}`}
+              {submitting ? 'Processing Order...' : `Confirm Order · PKR ${total.toFixed(2)}`}
             </button>
           </div>
         </form>

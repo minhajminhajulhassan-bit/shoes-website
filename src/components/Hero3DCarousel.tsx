@@ -206,12 +206,12 @@ export function Hero3DCarousel({
                         {product.name}
                       </h2>
                       <div className="mt-1 flex items-center gap-2">
-                        <span className="font-mono-num text-base sm:text-lg font-semibold text-white">
-                          ${product.price}
+                        <span className="font-mono-num text-base sm:text-lg font-semibold text-white whitespace-nowrap">
+                          PKR {product.price}
                         </span>
                         {product.originalPrice > product.price && (
-                          <span className="font-mono-num text-xs text-zinc-500 line-through">
-                            ${product.originalPrice}
+                          <span className="font-mono-num text-xs text-zinc-500 line-through whitespace-nowrap">
+                            PKR {product.originalPrice}
                           </span>
                         )}
                       </div>

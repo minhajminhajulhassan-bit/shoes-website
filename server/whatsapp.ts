@@ -125,7 +125,7 @@ function resolvePublicImageUrl(imagePath: string, appBaseUrl?: string): string {
 function formatProductBlock(item: CartItem, appBaseUrl?: string): string {
   const sku = deriveProductSku(item.productId, item.sku);
   const variation = `UK ${item.size}, ${item.color}`;
-  const price = `$${item.price.toFixed(2)}`;
+  const price = `PKR ${item.price.toFixed(2)}`;
   const imageUrl = resolvePublicImageUrl(item.image, appBaseUrl);
   const lines = [
     item.name,
@@ -154,11 +154,11 @@ export function formatOrderWhatsAppMessage(order: Order, appBaseUrl?: string): s
     .map((item) => formatProductBlock(item, appBaseUrl))
     .join('\n\n');
 
-  const shippingDisplay = order.shippingFee === 0 ? 'Free' : `$${order.shippingFee.toFixed(2)}`;
+  const shippingDisplay = order.shippingFee === 0 ? 'Free' : `PKR ${order.shippingFee.toFixed(2)}`;
   const discountDisplay =
     order.discountAmount > 0
-      ? `-$${order.discountAmount.toFixed(2)}${order.couponCode ? ` (${order.couponCode})` : ''}`
-      : '$0.00';
+      ? `-PKR ${order.discountAmount.toFixed(2)}${order.couponCode ? ` (${order.couponCode})` : ''}`
+      : 'PKR 0.00';
 
   const paymentDisplay = order.paymentReference
     ? `${order.paymentMethod} (${order.paymentReference})`
@@ -185,7 +185,7 @@ export function formatOrderWhatsAppMessage(order: Order, appBaseUrl?: string): s
     '',
     '━━━━━━━━━━━━━━━━ 💰 PAYMENT SUMMARY ━━━━━━━━━━━━━━━━',
     '',
-    `Subtotal: $${order.subtotal.toFixed(2)} Shipping: ${shippingDisplay} Discount: ${discountDisplay} TOTAL: $${order.total.toFixed(2)}`,
+    `Subtotal: PKR ${order.subtotal.toFixed(2)} Shipping: ${shippingDisplay} Discount: ${discountDisplay} TOTAL: PKR ${order.total.toFixed(2)}`,
     '',
     `Payment Method: ${paymentDisplay} Order Status: ${order.status}`,
     '',
@@ -289,7 +289,7 @@ function buildTemplatePayload(
             { type: 'text', text: order.customerPhone },
             { type: 'text', text: `${order.shippingAddress}, ${order.city} ${order.postalCode}` },
             { type: 'text', text: productSummary },
-            { type: 'text', text: `$${order.total.toFixed(2)}` },
+            { type: 'text', text: `PKR ${order.total.toFixed(2)}` },
             { type: 'text', text: order.paymentMethod },
           ],
         },

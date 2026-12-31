@@ -224,7 +224,7 @@ export function ShopPage({
       <div>
         <div className="flex items-center justify-between text-xs mb-2">
           <span className="font-semibold uppercase tracking-wider text-zinc-400">Max Price</span>
-          <span className="font-mono-num font-semibold text-white">${filters.maxPrice}</span>
+          <span className="font-mono-num font-semibold text-white">PKR {filters.maxPrice}</span>
         </div>
         <input
           type="range"
